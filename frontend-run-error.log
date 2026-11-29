@@ -1,0 +1,153 @@
+21:15:06 [vite] http proxy error: /api/dashboard
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:15:06 [vite] http proxy error: /api/plants
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:15:06 [vite] http proxy error: /api/camera/stream
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:15:06 [vite] http proxy error: /api/dashboard
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:15:06 [vite] http proxy error: /api/plants
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:15:11 [vite] http proxy error: /api/settings
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:15:11 [vite] http proxy error: /api/settings
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:15:42 [vite] http proxy error: /api/settings/camera
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:17:25 [vite] http proxy error: /api/camera/stream
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:17:33 [vite] http proxy error: /api/camera/upload
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:17:53 [vite] http proxy error: /api/analyses
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:17:53 [vite] http proxy error: /api/analyses
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:17:55 [vite] http proxy error: /api/camera/stream
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:18:32 [vite] http proxy error: /api/camera/stream
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:18:37 [vite] http proxy error: /api/camera/upload
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:20:53 [vite] http proxy error: /api/camera/stream
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:21:24 [vite] http proxy error: /api/camera/stream
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:21:31 [vite] http proxy error: /api/camera/upload
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:21:49 [vite] http proxy error: /api/dashboard
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:21:49 [vite] http proxy error: /api/plants
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:22:00 [vite] http proxy error: /api/camera/stream
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:23:01 [vite] http proxy error: /api/camera/upload
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:23:17 [vite] http proxy error: /api/camera/upload
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:23:31 [vite] http proxy error: /api/camera/stream
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:23:33 [vite] http proxy error: /api/analyses
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:23:33 [vite] http proxy error: /api/analyses
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:23:37 [vite] http proxy error: /api/reports
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:23:37 [vite] http proxy error: /api/reports
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:23:41 [vite] http proxy error: /api/analyses
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:23:41 [vite] http proxy error: /api/analyses
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:23:45 [vite] http proxy error: /api/camera/stream
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:23:50 [vite] http proxy error: /api/settings
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:23:50 [vite] http proxy error: /api/settings
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:24:51 [vite] http proxy error: /api/camera/stream
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:25:29 [vite] http proxy error: /api/camera/upload
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:42:34 [vite] http proxy error: /api/camera/stream
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:221:20)
+21:42:42 [vite] http proxy error: /api/settings/camera
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:42:44 [vite] http proxy error: /api/settings/test-camera?url=http%3A%2F%2F10.105.234.29%2F
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:42:51 [vite] http proxy error: /api/camera/stream
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+21:42:51 [vite] http proxy error: /files/0470d0da00bc458cb9bb862d73ea1425.jpg
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+22:02:44 [vite] http proxy error: /api/camera/stream
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:221:20)
+22:02:46 [vite] http proxy error: /api/camera/stream?attempt=79
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+22:02:49 [vite] http proxy error: /api/camera/stream?attempt=80
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+22:02:52 [vite] http proxy error: /api/camera/stream?attempt=81
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+22:02:55 [vite] http proxy error: /api/camera/stream?attempt=82
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+22:02:58 [vite] http proxy error: /api/camera/stream?attempt=83
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+22:03:01 [vite] http proxy error: /api/camera/stream?attempt=84
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)
+22:33:26 [vite] http proxy error: /api/camera/stream?attempt=0
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:221:20)
+22:41:16 [vite] http proxy error: /api/camera/stream?attempt=0
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:221:20)
+12:21:14 [vite] http proxy error: /api/camera/stream?attempt=4
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:221:20)
+12:21:34 [vite] http proxy error: /api/camera/stream?attempt=5
+Error: connect ECONNREFUSED 127.0.0.1:8001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)

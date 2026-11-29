@@ -3,5 +3,6 @@ dist/
 backend/.env
 backend/.venv*/
 backend/data/
+backend/models/*.pt
 __pycache__/
 *.py[cod]
